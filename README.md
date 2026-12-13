@@ -59,6 +59,10 @@ As medidas podem ficar **salvas por nome**, para reutilizar nas próximas peças
 
 Em desenvolvimento. Este repositório reúne a apresentação do projeto e a descrição do seu funcionamento; as próximas etapas são implementar o cálculo da silhueta, o catálogo dos 12 modelos, o desenho dos moldes com cotas e o cálculo de metragem com plano de corte.
 
+## Créditos
+
+Desenvolvido por JB Developer (Jocianne Albuquerque Santos), Teresina, PI.
+
 ---
 
 > *"A força e a dignidade são os seus vestidos, e ri-se do dia futuro."*
